@@ -22,7 +22,9 @@
   <img src="experience-timeline (1).svg" alt="Timeline of three roles:  Northern Trust Corporation (Software Engineer Intern, Dec 2025 to present), Spense Reliable Fintech (Full Stack Developer, Dec 2022 to Aug 2024), BrioBrill (Junior Software Developer, Jun 2021 to Oct 2022)" width="100%">
 </div>
 
-
+<div align="center">
+  <img src="impact-highlights (1).svg" width="100%">
+</div>
 
 `JavaScript` `React` `Node.js` `Java` `Spring Boot` `MySQL` `REST APIs` `Role-Based Access Control` `Git`
 
