@@ -14,12 +14,12 @@
   <img src="techno.svg" alt="Tech stack: Python, Java, JavaScript, TypeScript, Go, C++, SQL, React, Spring Boot, Node.js, AWS, Docker, Kubernetes, PostgreSQL, Kafka, JUnit, Git and more" width="100%">
 </div>
 <div align="center">
-  <img src="experience-header.svg" alt="Professional Experience: building reliable software, improving systems, delivering measurable impact" width="100%">
+  <img src="experience-header (1)" alt="Professional Experience: building reliable software, improving systems, delivering measurable impact" width="100%">
 </div>
 
 
 <div align="center">
-  <img src="experience-timeline.svg" alt="Timeline of three roles:  Northern Trust Corporation (Software Engineer Intern, Dec 2025 to present), Spense Reliable Fintech (Full Stack Developer, Dec 2022 to Aug 2024), BrioBrill (Junior Software Developer, Jun 2021 to Oct 2022)" width="100%">
+  <img src="experience-timeline (1).svg" alt="Timeline of three roles:  Northern Trust Corporation (Software Engineer Intern, Dec 2025 to present), Spense Reliable Fintech (Full Stack Developer, Dec 2022 to Aug 2024), BrioBrill (Junior Software Developer, Jun 2021 to Oct 2022)" width="100%">
 </div>
 
 
