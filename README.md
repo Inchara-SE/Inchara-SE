@@ -14,7 +14,7 @@
   <img src="techno.svg" alt="Tech stack: Python, Java, JavaScript, TypeScript, Go, C++, SQL, React, Spring Boot, Node.js, AWS, Docker, Kubernetes, PostgreSQL, Kafka, JUnit, Git and more" width="100%">
 </div>
 <div align="center">
-  <img src="experience-header (1)" alt="Professional Experience: building reliable software, improving systems, delivering measurable impact" width="100%">
+  <img src="experience-header (1).svg" alt="Professional Experience: building reliable software, improving systems, delivering measurable impact" width="100%">
 </div>
 
 
